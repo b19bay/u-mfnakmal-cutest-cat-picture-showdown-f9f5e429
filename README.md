@@ -12,7 +12,7 @@ A grey-blue kitten in a sunflower crown waves hello while hugging a smiling plus
 node main.ts
 ```
 
-This writes the picture to `$MAKEFUN_OUTPUT_DIR/entry.png` (or `/output/entry.png` when the variable is unset). The picture is 1024×1024 px and 306,075 bytes, inside the 1 MiB gate.
+This writes the picture to `$MAKEFUN_OUTPUT_DIR/entry.png` (or `/output/entry.png` when the variable is unset). The picture is 1024×1024 px and 560,282 bytes, inside the 1 MiB gate.
 
 ---
 

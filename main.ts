@@ -1,7 +1,7 @@
 // Cutest Cat Picture Showdown — entry program.
 //
 // The entry is one AI-generated picture of a cat, stored in this repo as
-// entry.png (1024x1024, JPEG bytes, 306075 bytes — inside the 1 MiB gate).
+// entry.png (1024x1024, JPEG bytes, 560282 bytes — inside the 1 MiB gate).
 // This program copies that picture to the output directory as entry.png.
 // It is fully deterministic: the same input bytes always produce the same
 // output bytes. No network, no clock, no environment reads except the
